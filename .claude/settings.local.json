@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:support.claude.com)",
+      "Bash(uv sync:*)",
+      "Bash(ANTHROPIC_API_KEY=test GITHUB_WEBHOOK_SECRET=test GITHUB_TOKEN=test timeout 5 uv run python:*)",
+      "Bash(ANTHROPIC_API_KEY=test GITHUB_WEBHOOK_SECRET=test GITHUB_TOKEN=test uv run python:*)",
+      "Bash(ANTHROPIC_API_KEY=test GITHUB_WEBHOOK_SECRET=test GITHUB_TOKEN=test PORT=8765 uv run python:*)",
+      "Bash(ANTHROPIC_API_KEY=test GITHUB_WEBHOOK_SECRET=mysecret GITHUB_TOKEN=test PORT=8766 uv run python:*)"
+    ]
+  }
+}
